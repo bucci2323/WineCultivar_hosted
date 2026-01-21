@@ -1,0 +1,6 @@
+Name: MARTINS VICTOR MMADUABUCHI
+Matric Number: 22CH032030
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: 
+GitHub repository link: https://github.com/bucci2323/WineCultivar_hosted
